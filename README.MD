@@ -1,7 +1,5 @@
 # Quiz Leaderboard System
 
-Internship assignment solution — Bajaj Finserv Health × SRM Java Qualifier.
-
 ## Problem Summary
 
 Poll an external quiz API 10 times, deduplicate score events, aggregate per-participant totals, and submit a sorted leaderboard.
